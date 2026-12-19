@@ -1,0 +1,1 @@
+export const POINTS = { appearanceUnder60: 1, appearance60OrMore: 2, assist: 3, bonusFirst: 3, bonusSecond: 2, bonusThird: 1, yellowCard: -1, redCard: -3, ownGoal: -2, goalkeeperGoal: 10, defenderGoal: 6, midfielderGoal: 5, forwardGoal: 4 } as const;

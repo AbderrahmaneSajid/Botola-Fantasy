@@ -1,0 +1,3 @@
+export const SQUAD_RULES = { budgetDh: 100_000_000, squadSize: 15, maximumFromOneClub: 3, positions: { GK: 2, DEF: 5, MID: 5, FWD: 3 } } as const;
+export type SquadPosition = keyof typeof SQUAD_RULES.positions;
+export function canAddPlayer(input: { currentSize: number; currentBudgetDh: number; playerPriceDh: number; positionCount: number; position: SquadPosition; clubCount: number }) { return input.currentSize < SQUAD_RULES.squadSize && input.currentBudgetDh + input.playerPriceDh <= SQUAD_RULES.budgetDh && input.positionCount < SQUAD_RULES.positions[input.position] && input.clubCount < SQUAD_RULES.maximumFromOneClub; }
