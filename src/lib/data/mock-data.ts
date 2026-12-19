@@ -7,6 +7,8 @@ export type MockPlayer = {
   position: PlayerPosition;
   initials: string;
   price: number;
+  image?: string | null;
+  clubLogo?: string | null;
 };
 
 export const mockPlayers: MockPlayer[] = [
